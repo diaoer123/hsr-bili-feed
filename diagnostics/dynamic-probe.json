@@ -1,0 +1,28 @@
+{
+  "checked_at": "2026-12-20T14:37:33+00:00",
+  "uid": 1340190821,
+  "runner": "github-actions",
+  "authenticated": false,
+  "purpose": "test anonymous access to official dynamics, including pictures and text",
+  "results": [
+    {
+      "name": "public_space_feed",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/feed/space?host_mid=1340190821&timezone_offset=-480&platform=web",
+      "http_status": 412,
+      "error": "HTTP error"
+    },
+    {
+      "name": "public_dynamic_detail_control",
+      "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=982292680720203818",
+      "http_status": 200,
+      "bytes": 1777,
+      "code": 0,
+      "message": "0",
+      "data_fields": [
+        "item"
+      ],
+      "item_count": 0,
+      "dynamics": []
+    }
+  ]
+}
