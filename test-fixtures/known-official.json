@@ -1,0 +1,32 @@
+{
+  "status": "test-fixture",
+  "official": true,
+  "uid": 1340190821,
+  "author": "崩坏星穹铁道",
+  "scope": "synthetic_offline_test_only",
+  "checked_at": "2026-12-20T09:28:00Z",
+  "items": [
+    {
+      "id": "bili:BV1SYNTHETIC0",
+      "bvid": "BV1WGUpzVEkW",
+      "title": "恭喜@测试用户等10位同学中奖，已私信通知，详情请点击抽奖查看。",
+      "link": "https://www.bilibili.com/video/BV1SYNTHETIC0",
+      "pubDate": "2026-12-20T04:00:00Z",
+      "description": "「一部经典大片，要有别具一格的面孔、别开生面的开场、别出心裁的想象、别有深意的镜头，再加上——」\n「别，别再加了……」\n \n中文CV：\n艾莲——萧清源\n耀嘉音——小N / 歌：于梓贝\n星神★阿哈——子音\n爻光——秦紫翼\n帕姆——蒋丽\n ‌\n日文CV：\n艾莲——若山诗音\n耀嘉音——远藤绫/ 歌：于梓贝\n星神★阿哈——户松遥\n爻光——花泽香菜\n帕姆——长泽美树\n ‌\n英文CV：\n艾莲——Giselle Fernandez\n耀嘉音——Molly Zhang / Song vocals: 于梓贝\n星神★阿哈——A",
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/1733fd40442cb06f96328b5ee34c0c3a3931a77c.jpg",
+      "author": "崩坏星穹铁道",
+      "guid": "bili:TEST-WINNER"
+    },
+    {
+      "id": "bili:BV1SYNTHETIC1",
+      "bvid": "BV1WGUpzVEkW",
+      "title": "《崩坏：星穹铁道》官方投稿合成测试标题",
+      "link": "https://www.bilibili.com/video/BV1SYNTHETIC1",
+      "pubDate": "2026-12-20T04:00:00Z",
+      "description": "「一部经典大片，要有别具一格的面孔、别开生面的开场、别出心裁的想象、别有深意的镜头，再加上——」\n「别，别再加了……」\n \n中文CV：\n艾莲——萧清源\n耀嘉音——小N / 歌：于梓贝\n星神★阿哈——子音\n爻光——秦紫翼\n帕姆——蒋丽\n ‌\n日文CV：\n艾莲——若山诗音\n耀嘉音——远藤绫/ 歌：于梓贝\n星神★阿哈——户松遥\n爻光——花泽香菜\n帕姆——长泽美树\n ‌\n英文CV：\n艾莲——Giselle Fernandez\n耀嘉音——Molly Zhang / Song vocals: 于梓贝\n星神★阿哈——A",
+      "thumbnail": "https://i2.hdslb.com/bfs/archive/1733fd40442cb06f96328b5ee34c0c3a3931a77c.jpg",
+      "author": "崩坏星穹铁道",
+      "guid": "bili:TEST-NORMAL"
+    }
+  ]
+}
