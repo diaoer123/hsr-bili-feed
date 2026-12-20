@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-20T14:44:01+00:00",
+  "checked_at": "2026-12-20T14:48:17+00:00",
   "uid": 1340190821,
   "runner": "github-actions",
   "authenticated": false,
@@ -15,14 +15,22 @@
       "name": "public_dynamic_detail_control",
       "url": "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=982292680720203818",
       "http_status": 200,
-      "bytes": 1777,
-      "code": 0,
-      "message": "0",
-      "data_fields": [
-        "item"
-      ],
+      "bytes": 39,
+      "code": -352,
+      "message": "-352",
+      "data_fields": [],
       "item_count": 0,
       "dynamics": []
+    },
+    {
+      "name": "public_web_reader",
+      "http_status": 200,
+      "characters": 12818,
+      "contains_official_name": true,
+      "contains_current_activity_marker": true,
+      "contains_post_picture": true,
+      "contains_show_more": true,
+      "contains_login_challenge": false
     }
   ]
 }
