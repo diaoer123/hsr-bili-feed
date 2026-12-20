@@ -30,16 +30,25 @@ def get_json(url, referer="https://www.bilibili.com/"):
     return obj
 
 def verify_account():
-    d = get_json("https://api.bilibili.com/x/web-interface/card?mid=" + str(UID))
-    if d.get("code") != 0:
-        raise RuntimeError("account identity unavailable")
-    card = d.get("data", {}).get("card", {})
-    if str(card.get("mid")) != str(UID) or card.get("name") != "崩坏星穹铁道":
-        raise RuntimeError("official account identity mismatch")
-    official = card.get("Official") or card.get("official_verify") or {}
-    if official.get("role", official.get("type")) != 1:
-        raise RuntimeError("account is not verified official account")
-    return card
+    # The public card endpoint sometimes returns a degraded payload without badge keys.
+    # Require a positive badge, and retry only such incomplete responses, not bad identities.
+    for attempt in range(3):
+        d = get_json("https://api.bilibili.com/x/web-interface/card?mid=" + str(UID))
+        if d.get("code") != 0:
+            raise RuntimeError("account identity unavailable")
+        card = d.get("data", {}).get("card", {})
+        if str(card.get("mid")) != str(UID) or card.get("name") != "崩坏星穹铁道":
+            raise RuntimeError("official account identity mismatch")
+        official = card.get("Official") or {}
+        verify = card.get("official_verify") or {}
+        # Bilibili docs: verified badge type 1 = verified; role 3=company.
+        if official.get("type") == 1 and official.get("role") in (3,4,5,6) and "官方账号" in (official.get("title") or verify.get("desc") or ""):
+            return card
+        if official.get("type") in (0, -1) or (verify and verify.get("type") in (0, -1)):
+            raise RuntimeError("account is not verified official account")
+        if attempt < 2:
+            time.sleep(2)
+    raise RuntimeError("official verification badge missing from incomplete public profile")
 
 def fetch_entries():
     d = get_json("https://api.bilibili.com/x/series/recArchivesByKeywords?" + urllib.parse.urlencode({"mid": UID, "keywords": "", "ps": 20, "pn": 1}))
