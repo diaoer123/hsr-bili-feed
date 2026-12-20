@@ -60,16 +60,28 @@ def fetch(name, url, headers=None):
 def main():
     out = ROOT / "dynamic-probe.json"
     out.parent.mkdir(exist_ok=True)
-    placeholder = pathlib.Path("diagnostics/sample-official-dynamic.json")
+    placeholder = pathlib.Path("sample-official-dynamic.json")
     out.write_text(placeholder.read_text(encoding="utf-8") if placeholder.is_file() else "{}\n", encoding="utf-8")
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     results = [fetch("public_space_feed", f"https://api.bilibili.com/x/polymer/web-dynamic/v1/feed/space?host_mid={UID}&timezone_offset=-480&platform=web")]
     time.sleep(2)
     results += [fetch("public_dynamic_detail_control", "https://api.bilibili.com/x/polymer/web-dynamic/v1/detail?id=982292680720203818")]
+    reader_url = "https://r.jina.ai/https://space.bilibili.com/1340190821/dynamic"
+    try:
+        req = urllib.request.Request(reader_url, headers={"User-Agent": "LangBot-developer-probe/1.0", "Accept": "text/plain"})
+        with urllib.request.urlopen(req, timeout=25) as response:
+            markdown = response.read(200_000).decode("utf-8", "replace")
+        result = {"name": "public_web_reader", "http_status": response.status, "characters": len(markdown), "contains_official_name": "崩坏星穹铁道" in markdown, "contains_current_activity_marker": "萌物大乱斗" in markdown, "contains_post_picture": "hdslb.com/bfs/new_dyn/" in markdown, "contains_show_more": "More" in markdown, "contains_login_challenge": "Just a moment..." in markdown}
+    except Exception as error:
+        result = {"name": "public_web_reader", "error": type(error).__name__, "detail": str(error)[:180]}
+    results.append(result)
     report = {"checked_at": now, "uid": UID, "runner": "github-actions", "authenticated": False,
               "purpose": "test anonymous access to official dynamics, including pictures and text", "results": results}
     out.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     r = results[0]
+    if result.get("contains_official_name") and result.get("contains_current_activity_marker") and result.get("contains_post_picture"):
+        print("Fallback generic reader returned current official text and image content, NOT structured post IDs. Needs extraction/validation before any production feed.")
+        return
     if r.get("code") != 0 or "item_count" not in r:
         raise RuntimeError("anonymous official dynamics listing unavailable on hosted runner: " + json.dumps({k:r.get(k) for k in ("http_status","code","message","error")}))
     if not any(x.get("author_mid") == UID for x in r["dynamics"]):
