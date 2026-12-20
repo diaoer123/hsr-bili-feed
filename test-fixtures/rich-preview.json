@@ -1,0 +1,25 @@
+{
+  "status": "probe-ok",
+  "scope": "synthetic_only",
+  "author": "崩坏星穹铁道",
+  "uid": 1340190821,
+  "authenticated": false,
+  "public_source": "https://rsshub-balancer.virworks.moe/bilibili/user/dynamic/1340190821",
+  "checked_at": "2026-12-20T15:11:08.318072Z",
+  "winner_title_items_excluded": 2,
+  "items": [
+    {
+      "id": "bili:dynamic:999999999999999999",
+      "link": "https://t.bilibili.com/999999999999999999",
+      "title": "模拟器专用预览（非真实投稿）· 符文之匣展示图",
+      "preview": "仅用于预览 QQ 图片消息布局，非真实投稿、非真实消息。",
+      "text": "测试消息。若收到此内容，说明图文工作流测试已进入群。",
+      "images": [
+        "https://i0.hdslb.com/bfs/new_dyn/74e268367372eb5b4206ec6765290dce1340190821.jpg"
+      ],
+      "pubDate": "2026-12-20T04:00:00Z",
+      "author": "崩坏星穹铁道",
+      "__synthetic": true
+    }
+  ]
+}
