@@ -1,0 +1,34 @@
+name: Probe official Bilibili dynamics
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - .github/workflows/dynamic-probe.yml
+permissions:
+  contents: write
+concurrency:
+  group: hsr-dynamic-probe
+  cancel-in-progress: false
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Standard anonymous public listing, no retries
+        run: python diagnostics/probe_dynamics.py
+      - name: Publish sanitized transport result
+        if: always()
+        run: |
+          if [ -f diagnostics/dynamic-probe.json ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898293+github-actions[bot]@users.noreply.github.com"
+            git add diagnostics/dynamic-probe.json
+            git diff --cached --quiet || git commit -m "Record anonymous dynamic probe result"
+            git push
+          fi
