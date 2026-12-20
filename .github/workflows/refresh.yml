@@ -1,1 +1,34 @@
-bmFtZTogUmVmcmVzaCBvZmZpY2lhbCBCaWxpYmlsaSBmZWVkCm9uOgogIHNjaGVkdWxlOgogICAgLSBjcm9uOiAiNywzNyAqICogKiAqIgogIHdvcmtmbG93X2Rpc3BhdGNoOgpwZXJtaXNzaW9uczoKICBjb250ZW50czogd3JpdGUKY29uY3VycmVuY3k6CiAgZ3JvdXA6IGhzci1vZmZpY2lhbC1mZWVkCiAgY2FuY2VsLWluLXByb2dyZXNzOiBmYWxzZQpqb2JzOgogIHJlZnJlc2g6CiAgICBydW5zLW9uOiB1YnVudHUtbGF0ZXN0CiAgICB0aW1lb3V0LW1pbnV0ZXM6IDUKICAgIHN0ZXBzOgogICAgICAtIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgcmVmOiBtYWluCiAgICAgIC0gdXNlczogYWN0aW9ucy9zZXR1cC1weXRob25AdjUKICAgICAgICB3aXRoOgogICAgICAgICAgcHl0aG9uLXZlcnNpb246ICIzLjEyIgogICAgICAtIG5hbWU6IEZldGNoIGFuZCB2YWxpZGF0ZSBvZmZpY2lhbCB1cGxvYWRzCiAgICAgICAgcnVuOiBweXRob24gZmV0Y2hfZmVlZC5weQogICAgICAtIG5hbWU6IENvbW1pdCBvbmx5IGNoYW5nZWQgdmVyaWZpZWQgcHVibGljIGZlZWQKICAgICAgICBydW46IHwKICAgICAgICAgIGlmIFsgLXogIiQoZ2l0IHN0YXR1cyAtLXBvcmNlbGFpbiBkb2NzKSIgXTsgdGhlbgogICAgICAgICAgICBlY2hvICJGZWVkIHVuY2hhbmdlZCIKICAgICAgICAgICAgZXhpdCAwCiAgICAgICAgICBmaQogICAgICAgICAgZ2l0IGNvbmZpZyB1c2VyLm5hbWUgImdpdGh1Yi1hY3Rpb25zW2JvdF0iCiAgICAgICAgICBnaXQgY29uZmlnIHVzZXIuZW1haWwgIjQxODk4MjkzK2dpdGh1Yi1hY3Rpb25zW2JvdF1AdXNlcnMubm9yZXBseS5naXRodWIuY29tIgogICAgICAgICAgZ2l0IGFkZCBkb2NzL2ZlZWQuanNvbiBkb2NzL2ZlZWQueG1sCiAgICAgICAgICBnaXQgY29tbWl0IC1tICJjaG9yZTogcmVmcmVzaCBCaWxpYmlsaSBvZmZpY2lhbCB1cGxvYWQgZmVlZCIKICAgICAgICAgIGdpdCBwdXNoCg==bmFtZTogUmVmcmVzaCBvZmZpY2lhbCBCaWxpYmlsaSBmZWVkCm9uOgogIHNjaGVkdWxlOgogICAgLSBjcm9uOiAiNywzNyAqICogKiAqIgogIHdvcmtmbG93X2Rpc3BhdGNoOgpwZXJtaXNzaW9uczoKICBjb250ZW50czogd3JpdGUKY29uY3VycmVuY3k6CiAgZ3JvdXA6IGhzci1vZmZpY2lhbC1mZWVkCiAgY2FuY2VsLWluLXByb2dyZXNzOiBmYWxzZQpqb2JzOgogIHJlZnJlc2g6CiAgICBydW5zLW9uOiB1YnVudHUtbGF0ZXN0CiAgICB0aW1lb3V0LW1pbnV0ZXM6IDUKICAgIHN0ZXBzOgogICAgICAtIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgcmVmOiBtYWluCiAgICAgIC0gdXNlczogYWN0aW9ucy9zZXR1cC1weXRob25AdjUKICAgICAgICB3aXRoOgogICAgICAgICAgcHl0aG9uLXZlcnNpb246ICIzLjEyIgogICAgICAtIG5hbWU6IEZldGNoIGFuZCB2YWxpZGF0ZSBvZmZpY2lhbCB1cGxvYWRzCiAgICAgICAgcnVuOiBweXRob24gZmV0Y2hfZmVlZC5weQogICAgICAtIG5hbWU6IENvbW1pdCBvbmx5IGNoYW5nZWQgdmVyaWZpZWQgcHVibGljIGZlZWQKICAgICAgICBydW46IHwKICAgICAgICAgIGlmIFsgLXogIiQoZ2l0IHN0YXR1cyAtLXBvcmNlbGFpbiBkb2NzKSIgXTsgdGhlbgogICAgICAgICAgICBlY2hvICJGZWVkIHVuY2hhbmdlZCIKICAgICAgICAgICAgZXhpdCAwCiAgICAgICAgICBmaQogICAgICAgICAgZ2l0IGNvbmZpZyB1c2VyLm5hbWUgImdpdGh1Yi1hY3Rpb25zW2JvdF0iCiAgICAgICAgICBnaXQgY29uZmlnIHVzZXIuZW1haWwgIjQxODk4MjkzK2dpdGh1Yi1hY3Rpb25zW2JvdF1AdXNlcnMubm9yZXBseS5naXRodWIuY29tIgogICAgICAgICAgZ2l0IGFkZCBkb2NzL2ZlZWQuanNvbiBkb2NzL2ZlZWQueG1sCiAgICAgICAgICBnaXQgY29tbWl0IC1tICJjaG9yZTogcmVmcmVzaCBCaWxpYmlsaSBvZmZpY2lhbCB1cGxvYWQgZmVlZCIKICAgICAgICAgIGdpdCBwdXNoCg==
+name: Refresh official Bilibili feed
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hsr-official-feed
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch and validate official uploads
+        run: python fetch_feed.py
+      - name: Commit only changed verified public feed
+        run: |
+          if [ -z "$(git status --porcelain docs)" ]; then
+            echo "Feed unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898293+github-actions[bot]@users.noreply.github.com"
+          git add docs/feed.json docs/feed.xml
+          git commit -m "chore: refresh Bilibili official upload feed"
+          git push
