@@ -19,6 +19,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Restore exact original LF source from versioned backup on runner only
+        run: python unpack_dynamics.py
       - name: Fetch public mixed timeline and validate original media
         run: python dynamics_feed.py --out experiments
       - name: Save only a validated sanitized test snapshot
