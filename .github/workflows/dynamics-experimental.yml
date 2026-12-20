@@ -1,0 +1,30 @@
+name: Experimental official Bilibili rich dynamics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "42 * * * *"
+permissions:
+  contents: write
+concurrency:
+  group: hsr-experimental-dynamics
+  cancel-in-progress: false
+jobs:
+  mix-feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch public mixed timeline and validate original media
+        run: python dynamics_feed.py --out experiments
+      - name: Save only a validated sanitized test snapshot
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898293+github-actions[bot]@users.noreply.github.com"
+          git add experiments/official-dynamics.json experiments/official-dynamics.xml
+          git diff --cached --quiet || git commit -m "chore: save experimental rich dynamics test snapshot"
+          git push
