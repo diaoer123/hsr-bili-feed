@@ -5,9 +5,22 @@
   "uid": 1340190821,
   "authenticated": false,
   "public_source": "https://rsshub-balancer.virworks.moe/bilibili/user/dynamic/1340190821",
-  "checked_at": "2026-12-21T02:38:30.328796Z",
+  "checked_at": "2026-12-21T09:38:20.820706Z",
   "winner_title_items_excluded": 2,
   "items": [
+    {
+      "id": "bili:dynamic:1284140248123572229",
+      "link": "https://t.bilibili.com/1284140248123572229",
+      "title": "#崩坏星穹铁道# #来自胶卷的旅客# 「列车贪吃派对（测试版）」全新AI玩法试验来袭！ 在这里，你可以和角色伙伴们边打牌边自由聊天，游说角色与你一同打配合~ 快...",
+      "preview": "#崩坏星穹铁道# #来自胶卷的旅客# 「列车贪吃派对（测试版）」全新AI玩法试验来袭！ 在这里，你可以和角色伙伴们边打牌边自由聊天，游说角色与你一同打配合~ 快来了解相…",
+      "text": "#崩坏星穹铁道# #来自胶卷的旅客# 「列车贪吃派对（测试版）」全新AI玩法试验来袭！\n在这里，你可以和角色伙伴们边打牌边自由聊天，游说角色与你一同打配合~\n快来了解相关资讯吧！",
+      "images": [
+        "https://i0.hdslb.com/bfs/new_dyn/91e0fd278132e0e778fba8685c00f6901340190821.png"
+      ],
+      "image_count_total": 1,
+      "pubDate": "2026-12-21T04:00:00Z",
+      "author": "崩坏星穹铁道"
+    },
     {
       "id": "bili:dynamic:1283769379824074752",
       "link": "https://t.bilibili.com/1283769379824074752",
@@ -123,21 +136,6 @@
       "images": [],
       "image_count_total": 0,
       "pubDate": "2026-12-16T04:00:28Z",
-      "author": "崩坏星穹铁道"
-    },
-    {
-      "id": "bili:dynamic:1282269360334831633",
-      "link": "https://t.bilibili.com/1282269360334831633",
-      "title": "#崩坏星穹铁道# #来自胶卷的旅客# #星穹铁道绝区零联动# 角色前瞻 | 艾莲 开拓者好呀~今天为大家带来角色「艾莲（毁灭•冰）」与光锥「雨天请勿排班（毁灭）」的...",
-      "preview": "#崩坏星穹铁道# #来自胶卷的旅客# #星穹铁道绝区零联动# 角色前瞻 | 艾莲 开拓者好呀~今天为大家带来角色「艾莲（毁灭•冰）」与光锥「雨天请勿排班（毁灭）」的前瞻…",
-      "text": "#崩坏星穹铁道# #来自胶卷的旅客# #星穹铁道绝区零联动# 角色前瞻 | 艾莲\n开拓者好呀~今天为大家带来角色「艾莲（毁灭•冰）」与光锥「雨天请勿排班（毁灭）」的前瞻！",
-      "images": [
-        "https://i0.hdslb.com/bfs/new_dyn/37ceb841d360c47b8d2f72c696e2bc2a1340190821.jpg",
-        "https://i0.hdslb.com/bfs/new_dyn/2bd0d6f7316eb2f85c6631e57082a2a71340190821.jpg",
-        "https://i0.hdslb.com/bfs/new_dyn/0235fb8e03340a84a9e95d85074863b41340190821.gif"
-      ],
-      "image_count_total": 15,
-      "pubDate": "2026-12-16T03:00:00Z",
       "author": "崩坏星穹铁道"
     }
   ]
