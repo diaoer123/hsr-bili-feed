@@ -5,9 +5,22 @@
   "uid": 1340190821,
   "authenticated": false,
   "public_source": "https://rsshub-balancer.virworks.moe/bilibili/user/dynamic/1340190821",
-  "checked_at": "2026-12-23T10:51:25.864493Z",
+  "checked_at": "2026-12-23T18:12:48.796109Z",
   "winner_title_items_excluded": 4,
   "items": [
+    {
+      "id": "bili:dynamic:1284990651661811735",
+      "link": "https://t.bilibili.com/1284990651661811735",
+      "title": "#崩坏星穹铁道# #星穹铁道音乐# 活动音乐专辑《星空剧场4》即将上线 亲爱的开拓者： 《崩坏：星穹铁道》全新活动音乐专辑《星空剧场4 Astral Theater Vol.4》将...",
+      "preview": "#崩坏星穹铁道# #星穹铁道音乐# 活动音乐专辑《星空剧场4》即将上线 亲爱的开拓者： 《崩坏：星穹铁道》全新活动音乐专辑《星空剧场4 Astral Theater V…",
+      "text": "#崩坏星穹铁道# #星穹铁道音乐# 活动音乐专辑《星空剧场4》即将上线\n亲爱的开拓者：\n《崩坏：星穹铁道》全新活动音乐专辑《星空剧场4 Astral Theater Vol.4》将于12月24日正式上线！\n专辑共收录了31首由HOYO-MiX音乐团队为《崩坏：星穹铁道》创作的原声音乐，敬请期待~",
+      "images": [
+        "https://i0.hdslb.com/bfs/new_dyn/8106741829f039c9771069511fc3f9d21340190821.jpg"
+      ],
+      "image_count_total": 1,
+      "pubDate": "2026-12-23T11:00:00Z",
+      "author": "崩坏星穹铁道"
+    },
     {
       "id": "bili:dynamic:1284866956594249782",
       "link": "https://t.bilibili.com/1284866956594249782",
@@ -99,19 +112,6 @@
       ],
       "image_count_total": 1,
       "pubDate": "2026-12-21T06:00:00Z",
-      "author": "崩坏星穹铁道"
-    },
-    {
-      "id": "bili:dynamic:1284140248123572229",
-      "link": "https://t.bilibili.com/1284140248123572229",
-      "title": "#崩坏星穹铁道# #来自胶卷的旅客# 「列车贪吃派对（测试版）」全新AI玩法试验来袭！ 在这里，你可以和角色伙伴们边打牌边自由聊天，游说角色与你一同打配合~ 快...",
-      "preview": "#崩坏星穹铁道# #来自胶卷的旅客# 「列车贪吃派对（测试版）」全新AI玩法试验来袭！ 在这里，你可以和角色伙伴们边打牌边自由聊天，游说角色与你一同打配合~ 快来了解相…",
-      "text": "#崩坏星穹铁道# #来自胶卷的旅客# 「列车贪吃派对（测试版）」全新AI玩法试验来袭！\n在这里，你可以和角色伙伴们边打牌边自由聊天，游说角色与你一同打配合~\n快来了解相关资讯吧！",
-      "images": [
-        "https://i0.hdslb.com/bfs/new_dyn/91e0fd278132e0e778fba8685c00f6901340190821.png"
-      ],
-      "image_count_total": 1,
-      "pubDate": "2026-12-21T04:00:00Z",
       "author": "崩坏星穹铁道"
     },
     {
