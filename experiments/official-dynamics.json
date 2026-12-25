@@ -5,9 +5,22 @@
   "uid": 1340190821,
   "authenticated": false,
   "public_source": "https://rsshub-balancer.virworks.moe/bilibili/user/dynamic/1340190821",
-  "checked_at": "2026-12-24T17:55:50.955148Z",
-  "winner_title_items_excluded": 3,
+  "checked_at": "2026-12-25T03:21:53.813145Z",
+  "winner_title_items_excluded": 2,
   "items": [
+    {
+      "id": "bili:dynamic:1285439082745299012",
+      "link": "https://t.bilibili.com/1285439082745299012",
+      "title": "互动抽奖 #崩坏星穹铁道# 「贺图」 致 我的老朋友， 希望与欢笑的舞台已准备就绪，请接受我的登台邀请。 与你合作的魔术一直以来都很完美， 而今天你又会带来怎...",
+      "preview": "互动抽奖 #崩坏星穹铁道# 「贺图」 致 我的老朋友， 希望与欢笑的舞台已准备就绪，请接受我的登台邀请。 与你合作的魔术一直以来都很完美， 而今天你又会带来怎样的惊喜呢…",
+      "text": "互动抽奖 #崩坏星穹铁道# 「贺图」\n致 我的老朋友，\n希望与欢笑的舞台已准备就绪，请接受我的登台邀请。\n与你合作的魔术一直以来都很完美，\n而今天你又会带来怎样的惊喜呢？我很期待~\n阿哈\n———————————————————\n▉转发抽奖：\n关注并转发本条动态，帕姆将于12月31日抽取10位幸运开拓者各获得「随机角色周边」一份。",
+      "images": [
+        "https://i0.hdslb.com/bfs/new_dyn/d5c1412e55729a4eef54a2e144b0ce851340190821.jpg"
+      ],
+      "image_count_total": 1,
+      "pubDate": "2026-12-24T16:00:09Z",
+      "author": "崩坏星穹铁道"
+    },
     {
       "id": "bili:dynamic:1285238041753944116",
       "link": "https://t.bilibili.com/1285238041753944116",
