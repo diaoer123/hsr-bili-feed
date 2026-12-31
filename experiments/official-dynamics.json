@@ -5,9 +5,22 @@
   "uid": 1340190821,
   "authenticated": false,
   "public_source": "https://rsshub-balancer.virworks.moe/bilibili/user/dynamic/1340190821",
-  "checked_at": "2026-12-31T15:42:53.650465Z",
-  "winner_title_items_excluded": 10,
+  "checked_at": "2026-12-31T22:11:04.031292Z",
+  "winner_title_items_excluded": 9,
   "items": [
+    {
+      "id": "bili:dynamic:1288036666041172147",
+      "link": "https://t.bilibili.com/1288036666041172147",
+      "title": "互动抽奖 #崩坏星穹铁道# 「贺图」 与众人共享此刻，携欢笑同赴前方。 星穹列车直播再开启—— 「感谢大家的点赞和支持！ 为迎接崭新的未来，下一首是——」 —...",
+      "preview": "互动抽奖 #崩坏星穹铁道# 「贺图」 与众人共享此刻，携欢笑同赴前方。 星穹列车直播再开启—— 「感谢大家的点赞和支持！ 为迎接崭新的未来，下一首是——」 ——————…",
+      "text": "互动抽奖 #崩坏星穹铁道# 「贺图」\n与众人共享此刻，携欢笑同赴前方。\n星穹列车直播再开启——\n「感谢大家的点赞和支持！\n为迎接崭新的未来，下一首是——」\n———————————————————\n▉转发抽奖\n关注并转发本条动态，帕姆将于1月6日随机抽取10位开拓者各获得「星琼*200」一份。\n▉评论抽奖\n在评论区留下开拓者认为最适配新年的星穹铁道歌曲，帕姆将随机抽取评论区5位幸运开拓者各获得「随机角色周边」一份！",
+      "images": [
+        "https://i0.hdslb.com/bfs/new_dyn/81a8b05d666fdd0d3a806790bc9829631340190821.jpg"
+      ],
+      "image_count_total": 1,
+      "pubDate": "2026-12-31T16:00:06Z",
+      "author": "崩坏星穹铁道"
+    },
     {
       "id": "bili:dynamic:1287945359315697682",
       "link": "https://t.bilibili.com/1287945359315697682",
